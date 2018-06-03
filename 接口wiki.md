@@ -10,9 +10,20 @@
 | userName | String | 是 | admin | 用户名 |
 | pwd | String | 是 | 123 | 密码 |
 #### 返回结果
-`
-
-`
+##### 成功
+```
+{
+    "status": 1,
+    "msg": "login success"
+}
+```
+##### 失败
+```
+{
+    "status": 1,
+    "msg": "login success"
+}
+```
 ### 注销
 #### url：`/user/localLogout`
 #### method：`POST`
