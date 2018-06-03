@@ -17,13 +17,6 @@
     "msg": "login success"
 }
 ```
-##### 失败
-```
-{
-    "status": 1,
-    "msg": "login success"
-}
-```
 ### 注销
 #### url：`/user/localLogout`
 #### method：`POST`
