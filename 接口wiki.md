@@ -67,7 +67,96 @@
 }
 `
 ##### 正常
+```
+{
+    "status": 1,
+    "msg": "success",
+    "data": [
+        {
+            "_id": "5b0e778305373eafe9ceed5f",
+            "copyright": [
+                {
+                    "copyrightId": "5b0e792605373eafe9ceed61",
+                    "workName": "链书设计大全",
+                    "resourcesIpfsHash": "0x7cF2baAe306B1B0476843De3909097be0E6850f3",
+                    "resourcesIpfsDHash": "0x7cF2baAe306B1B0476843De3909097be0E6850f3",
+                    "localUrl": "http://localhost:3000/ChainBook/login?userName=admin&pwd=admin",
+                    "copyrightAddress": "版权合约的地址",
+                    "resourcesAddress": "资源合约地址"
+                }
+            ]
+        }
+    ]
+}
+```
+### 获取当前用户登记的版权列表
+#### url：`/user/getPurchasedResourcesByUser`
+#### method：`GET`
+#### 是否需要登录态：是
+#### 入参：无
+#### 返回结果
+##### 未登录
 `
-
+{
+    "status": 0,
+    "msg": "请先登录"
+}
 `
-
+##### 正常
+```
+{
+    "status": 1,
+    "msg": "success",
+    "data": [
+        {
+            "_id": "5b0e778305373eafe9ceed5f",
+            "purchasedResources": [
+                {
+                    "resourceId": "5b0f597905373eafe9ceed62",
+                    "resourceName": "以太坊白皮书",
+                    "type": "book",
+                    "tokenId": "book_contracts_token_id",
+                    "sellStatus": 1,
+                    "sellPrice": "20.00",
+                    "rentOutStatus": 0,
+                    "rentPrice": "2.00"
+                }
+            ]
+        }
+    ]
+}
+```
+### 获取当前用户登记的版权列表
+#### url：`/user/getRentResourcesByUser`
+#### method：`GET`
+#### 是否需要登录态：是
+#### 入参：无
+#### 返回结果
+##### 未登录
+`
+{
+    "status": 0,
+    "msg": "请先登录"
+}
+`
+##### 正常
+```
+{
+    "status": 1,
+    "msg": "success",
+    "data": [
+        {
+            "_id": "5b0e778305373eafe9ceed5f",
+            "rentResources": [
+                {
+                    "resourceId": "5b0f597905373eafe9ceed62",
+                    "resourceName": "以太坊白皮书",
+                    "type": "book",
+                    "tokenId": "book_contracts_token_id",
+                    "rentTime": 30
+                }
+            ]
+        }
+    ]
+}
+```
