@@ -232,4 +232,56 @@
     "msg": "挂出出租失败"
 }
 ```
+## 版权信息类
+### 获取资源版权信息详情
+#### url：`/copyright/getResourceCopyrightDetailById`
+#### method：`GET`
+#### 是否需要登录态：否
+#### 入参
+| 参数 | 类型 | 是否必填  | 示例 | 备注 |
+|------| ---- | ---- | ---- | ---- |
+| id | String | 是 | "5b0e792605373eafe9ceed61" | 版权资源的id |
+#### 返回结果
+##### 失败
+```
+{
+    "status": 0,
+    "msg": "get resource copyright detail fail."
+}
+```
+##### 成功
+```
+{
+    "status": 1,
+    "msg": "success",
+    "data": {
+        "rights": [
+            "发表权",
+            "修改权",
+            "出租权"
+        ],
+        "createDate": "2018-06-05T13:15:39.318Z",
+        "updateDate": "2018-06-05T13:15:39.318Z",
+        "_id": "5b0e792605373eafe9ceed61",
+        "workName": "链书设计大全",
+        "workCategory": "word",
+        "copyrightAddress": "版权合约的地址",
+        "resourceAddress": "资源合约的地址",
+        "resourceHash": "",
+        "resourceDHash": "",
+        "localUrl": "",
+        "account": "",
+        "author": [
+            {
+                "authorName": "eth",
+                "identityNum": "430080989080809801x"
+            }
+        ],
+        "workProperty": "原创",
+        "belong": "合作作品",
+        "auditStatus": 1,
+        "publishStatus": 1
+    }
+}
+```
 
