@@ -284,4 +284,26 @@
     }
 }
 ```
-
+### 申请资源版权信息详情
+#### url：`/copyright/apply`
+#### method：`POST`
+#### 是否需要登录态：是
+#### 入参
+| 参数 | 类型 | 是否必填  | 示例 | 备注 |
+|------| ---- | ---- | ---- | ---- |
+| workName | String | 是 | 链书设计大全 | 版权名称 |
+| workCategory | String | 是 | 文字 | 版权类别,可选值:`文字`、`口述` ...|
+| localUrl | String | 是 | "local/file/sample-xv20s51528202601031.doc" | 上传样本的url |
+| authors | JSONArray | 是 | `[{authorName:"某某",identityType:"身份证",identityNum: "430080989080809801x"}]` | 作者信息,身份类别,可选值:`身份证`、`护照` ...|
+| workProperty | String | 是 | 原创 | 著作属性，可选值:`原创`、`翻译` |
+| rights | String | 是 | `["发表权", "修改权","出租权" ]` | 版权资源的id |
+| belong | String | 是 | 合作作品 | 所属类别,可选值:`合作作品`、`护照` |
+#### 返回结果
+##### 失败
+```
+{
+    "status": 0,
+    "msg": "get resource copyright detail fail."
+}
+```
+##### 成功
