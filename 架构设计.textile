@@ -1,2 +1,2 @@
 ## 网络架构设计图
-![chainbook网络架构图](http://yijiebuyi.com/blog/8c94ccab84a48c5702158aac974f7841.html)
+!images/链书网络架构设计图.png(链书网络架构设计图)!
